@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Aditya
 
-<!--
-**AdityaGupta-45/AdityaGupta-45** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an AI & Data Science developer in Navi Mumbai, India. I build AI-powered applications—from RAG pipelines and multi-agent systems to fine-tuned LLMs.
 
-Here are some ideas to get you started:
+## Selected work
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Voice-Based Financial Transaction System** combines multimodal biometrics (voice and facial recognition) with agentic AI for real-time fraud detection.
+- **Domain Expiry Monitoring System** automatically monitors domain expiry dates using Python and the RDAP protocol.
+- **[Portfolio](https://guptaaditya.vercel.app/)** showcases my projects, experience, certifications, and blogs with a liquid-glass interface.
+
+## Tech
+
+I use Python, C++, SQL, and PySpark for data and backend work, LangGraph, CrewAI, and PEFT/LoRA for AI/ML, and Azure OpenAI, Docker, MLflow, and Vector DBs (FAISS, HNSW) for cloud and MLOps.
+
+## Contact
+
+[adityagupta1212349@gmail.com](mailto:adityagupta1212349@gmail.com) · [LinkedIn](https://linkedin.com/in/adityagupta1710/) · [Portfolio](https://guptaaditya.vercel.app/)
+```[cite: 20, 21, 22]
+
+---
